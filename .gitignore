@@ -10,3 +10,10 @@ __MACOSX/
 .DS_Store
 .env
 **/.venv/
+# Week 10 coursework
+!Week 10 - SQL, Properly/**
+Week 10 - SQL, Properly/**/*.db
+Week 10 - SQL, Properly/**/users.txt
+# Exclude Week 10 Python cache files
+Week 10 - SQL, Properly/**/__pycache__/
+Week 10 - SQL, Properly/**/*.pyc
